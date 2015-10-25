@@ -13,4 +13,4 @@ NScripter2を秀丸エディタで編集効率を上げるためのリソース�
 ぶっちゃげ、インテリセンスみたいな環境。LuaはMicrosoftのVisualStudioCodeの方が効率良さそう。
 
 ・CompleteXを使わせてもらえれば案外いけるのでは…
-<http://mobitan.org/hm/completex/>
+"http://mobitan.org/hm/completex/":http://mobitan.org/hm/completex/
