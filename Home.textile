@@ -4,16 +4,16 @@ Welcome to the nscr2_hidemaru wiki!
 ** NScripter2を秀丸エディタで編集効率を上げるためのリソース群
 
 * 現在の登録内容は…
-**[[秀丸エディタ向け単語補完辞書ファイル（NScripter2向け）]]
-***NScripter2のスクリプト効率化を目的とした単語補完を利用するためのものです。
-***リスト形式ならVisualStudio的な感じになると思います。
+** [[秀丸エディタ向け単語補完辞書ファイル（NScripter2向け）]]
+*** NScripter2のスクリプト効率化を目的とした単語補完を利用するためのものです。
+*** リスト形式ならVisualStudio的な感じになると思います。
 ** タスク
-***単語補完にその単語の詳細を表示するようなヘルプ機能を組み込めないか。。。
-***ぶっちゃげ、インテリセンスみたいな環境。LuaはMicrosoftのVisualStudioCodeの方が効率良さそう。
+*** 単語補完にその単語の詳細を表示するようなヘルプ機能を組み込めないか。。。
+*** ぶっちゃげ、インテリセンスみたいな環境。LuaはMicrosoftのVisualStudioCodeの方が効率良さそう。
 
-**CompleteXを使わせてもらえれば案外いけるのでは…
-***"http://mobitan.org/hm/completex/":http://mobitan.org/hm/completex/
+** CompleteXを使わせてもらえれば案外いけるのでは…
+*** "http://mobitan.org/hm/completex/":http://mobitan.org/hm/completex/
 
-**(2015/10/29)
-***CompleteXに辞書を組み込んでみた。はかどる！捗るよ！！！
-***というわけで、ヘルプファイルも組み込んでみるようにします
+** (2015/10/29)追記
+*** CompleteXに辞書を組み込んでみた。はかどる！捗るよ！！！
+*** というわけで、ヘルプファイルも組み込んでみるようにします
